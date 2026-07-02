@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PT GALIH RAFLI LUTHFI</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:red;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+header h1{
+    font-size:28px;
+}
+
+nav a{
+    color:red;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:red;
+}
+
+.hero h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#0d6efd;
+    color:red;
+    padding:12px 30px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#084298;
+}
+
+section{
+    padding:70px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0d6efd;
+}
+
+.about p{
+    text-align:center;
+    line-height:1.8;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:red;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.card h3{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+.portfolio{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.portfolio img{
+    width:100%;
+    border-radius:10px;
+}
+
+.contact{
+    background:#0d6efd;
+    color:red;
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    background:#222;
+    color:red;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:10px;
+    }
+
+    .hero h2{
+        font-size:35px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>PT GALIH RAFLI LUTHFI</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">Tentang</a>
+        <a href="#service">Layanan</a>
+        <a href="#portfolio">Portofolio</a>
+        <a href="#contact">Kontak Kami</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h2>Solusi Anda Membangun dan Mengembangkan Bisnis Modern</h2>
+        <p>Membangun masa depan yang cerah bersama teknologi dan inovasi.</p>
+        <a href="#contact" class="btn">Hubungi Kami</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>Tentang Kami</h2>
+
+    <p>
+        PT GALIH RAFLI LUTHFI merupakan perusahaan  yang dibangun sejak tahun 2026 yang bergerak di bidang teknologi, konsultasi bisnis, dan pengembangan solusi digital.
+        Kami berkomitmen memberikan layanan terbaik dengan mengutamakan
+        kualitas, inovasi, dan kepuasan pelanggan.
+    </p>
+</section>
+
+<section id="service">
+    <h2>Layanan Kami</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Membangun website profesional dan modern sesuai kebutuhan perusahaan.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mobile App</h3>
+            <p>Mengembangkan aplikasi Android dan iOS yang cepat dan aman.</p>
+        </div>
+
+        <div class="card">
+            <h3>IT Consultant</h3>
+            <p>Memberikan solusi teknologi terbaik untuk meningkatkan produktivitas bisnis.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="portfolio">
+    <h2>Portofolio</h2>
+
+    <div class="portfolio">
+
+        <img src="https://picsum.photos/500/300?1" alt="Project 1">
+
+        <img src="https://picsum.photos/500/300?2" alt="Project 2">
+
+        <img src="https://picsum.photos/500/300?3" alt="Project 3">
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+    <h2>Kontak Kami</h2>
+
+    <p>📍 Jl. Sukses Dunia Akhirat No. 354, Cilegon</p>
+    <p>📞 +62 811 5544 354</p>
+    <p>✉️ info@ptgalihrafliluthfo.com</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 PT GALIH RAFLI LUTHFI. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
